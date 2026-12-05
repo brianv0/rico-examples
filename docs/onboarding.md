@@ -16,7 +16,7 @@ By Friday you should have merged at least one change, however small. A typo fix 
 
 ## How we review
 
-Every change gets one approval before it merges. Reviews are about the change, not the person, and "I don't understand this" is a perfectly good review comment.
+Every change gets one approval before it merges, and a change to the payment flow gets two. Reviews are about the change, not the person, and "I don't understand this" is a perfectly good review comment.
 
 Keep pull requests small. A reviewer can say something useful about two hundred lines; about two thousand they can only say "looks fine".
 
