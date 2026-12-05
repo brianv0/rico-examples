@@ -26,7 +26,7 @@ If the queue depth is growing, the settlement worker is behind. It catches up on
 
 ## Rolling back
 
-Roll back first and investigate second. A rollback takes four minutes and is safe for every release that did not change the database schema.
+Roll back first and investigate second. A rollback takes about four minutes. It is safe for every release that did not change the database schema, and for releases whose migrations only added columns or tables.
 
 To roll back, run the deploy tool with the previous release tag. The tool refuses a rollback across a schema change and says which migration is in the way.
 
