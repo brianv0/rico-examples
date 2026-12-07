@@ -87,7 +87,7 @@ Usage
 <summary>With conda</summary>
 
 ```
-conda install ndarray
+conda install ndarray -c conda-forge
 ```
 
 </details>
