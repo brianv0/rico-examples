@@ -92,6 +92,8 @@ conda install ndarray -c conda-forge
 
 </details>
 
+or with `mamba`:
+
 <details>
 <summary>With mamba</summary>
 
